@@ -26,28 +26,4 @@ public class Makanan extends Produk {
         System.out.println("----------");
     }
 
-    public void setExpired(int expired) {
-        if (expired < 0) {
-            System.out.println("masa expired tidak boleh negatif");
-        } else {
-            this.expired = expired;
-        }
-    }
-
-    public void setExpired(int expired, String type) {
-        if (type.equals("Nasi")) {
-            if (expired > 4) {
-                System.out.println("Masa Expired Tidak Boleh Negatif");
-            } else {
-                this.expired = expired;
-            }
-        } else {
-            if (expired < 2) {
-                System.out.println("Masa Expired Tidak Boleh Negatif");
-            } else {
-                this.expired = expired;
-            }
-        }
-    }
-
-}
+    
