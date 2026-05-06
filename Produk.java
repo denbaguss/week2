@@ -1,5 +1,5 @@
 
- class Produk {
+abstract class Produk {
     private String nama; // hanya bisa diakses dalam class produk
     private double harga; // bisa diakses subclass meskipun beda package
     private int stok; // bisa diakses dari mana saja
