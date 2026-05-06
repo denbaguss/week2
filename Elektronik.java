@@ -1,5 +1,6 @@
 class Elektronik extends Produk {
     private String merek;
+    
     private int garansiTahun;
     private static final double PPN = 0.11;
 
@@ -28,4 +29,20 @@ class Elektronik extends Produk {
         System.out.println("--------");
     }
 
+    public double hitungDiskon(int jumlahBeli) {
+        return hitungTotalHarga(jumlahBeli) * PPN;
+    }
+
+    public double hitungDiskon(int jumlahBeli, double persenPajak) {
+        return hitungTotalHarga(jumlahBeli) * (persenPajak / 100);
+    }
+
+    public double hitungHargaSetelahPajak(int jumlahBeli) {
+        return hitungTotalHarga(jumlahBeli) + hitungPajak(jumlahBeli);
+    }
+
+    @Override
+    public double hitungPajak(double harga) {
+        return harga * 0.20;
+    }
 }
