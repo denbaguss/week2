@@ -5,7 +5,7 @@ class Elektronik extends Produk {
 
     public Elektronik(String nama, String merek, double harga,
             int stok, int garansiTahun) {
-        super(nama, harga, stok);
+        super(nama, merek, harga, stok);
         this.merek = merek;
         this.garansiTahun = garansiTahun;
     }
