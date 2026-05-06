@@ -14,12 +14,13 @@ public class Makanan extends Produk {
         return kedaluwarsa;
     }
 
-    // public String getKategori() {
-    // return kategori;
-    // }
+    public String getKategori() {
+        return kategori;
+    }
+
     @Override
     public void tampilInfo() {
-        // super.tampilInfo();
+         super.tampilInfo();
         System.out.println("expired : " + expired + " hari");
     }
 
