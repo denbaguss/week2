@@ -1,26 +1,31 @@
-public class Elektronik extends Produk{
+class Elektronik extends Produk {
     private String merek;
     private int garansiTahun;
-    public Elektronik(String nama, String kategori, double harga, int stok) {
-        super(nama, kategori, harga, stok);
-        this.garansi = garansi;
+    private static final double PPN = 0.11;
+
+    public Elektronik(String nama, String merek, double harga,
+            int stok, int garansiTahun) {
+        super(nama, harga, stok);
+        this.merek = merek;
+        this.garansiTahun = garansiTahun;
     }
-        @Override
-        public void tampilInfo(){
-            System.out.println("Elektronik");
-            super.tampilInfo();
-            System.out.println("expired : "+ garansi +" hari");
-        }
 
-        public void setGaransi(int garansi){
-            if(garansi <= 0){
-                System.out.println("masa expired tidak boleh negatif");
-            }else{
-                this.garansi = garansi;
-            }   
-        }
-        
+    public String getMerek() {
+        return merek;
+    }
 
-    
+    public int getGaransiTahun() {
+        return garansiTahun;
+    }
+
+    @Override
+    public void tampilInfo() {
+        System.out.println("[ELEKTRONIK]");
+        System.out.println("Nama    : " + getNama());
+        // super.tampilInfo();
+        System.out.println("Merek   : " + merek);
+        System.out.println("Garansi : " + garansiTahun + " tahun");
+        System.out.println("--------");
+    }
 
 }
