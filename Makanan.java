@@ -3,14 +3,23 @@ public class Makanan extends Produk {
     private String kedaluwarsa;
     private int expired;
 
-    public Makanan(String nama, String kategori, double harga, int stok) {
+    public Makanan(String nama, double harga, int stok,
+            String kedaluwarsa, String kategori) {
         super(nama, kategori, harga, stok);
-        this.expired = expired;
+        this.kedaluwarsa = kedaluwarsa;
+        // this.kategori = kategori;
     }
 
+    public String getKedaluwarsa() {
+        return kedaluwarsa;
+    }
+
+    // public String getKategori() {
+    // return kategori;
+    // }
     @Override
     public void tampilInfo() {
-        super.tampilInfo();
+        // super.tampilInfo();
         System.out.println("expired : " + expired + " hari");
     }
 
