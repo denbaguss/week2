@@ -1,5 +1,5 @@
 
-public class Produk {
+ class Produk {
     private String nama; // hanya bisa diakses dalam class produk
     private double harga; // bisa diakses subclass meskipun beda package
     private int stok; // bisa diakses dari mana saja
@@ -49,11 +49,4 @@ public class Produk {
                 "beli " + nama + " x " + jumlahBeli + " = Rp" + hitungTotalHarga(jumlahBeli) + " | sisa stok: " + stok);
     }
 
-    public void tampilInfo() {
-        // semua atribut bisa diakses di sini - kita masih di dalam class produk
-        System.out.println("produk   :" + nama);
-        System.out.println("harga    : Rp" + harga);
-        System.out.println("stok     :" + stok);
-        System.out.println("---------------");
-    }
 }
