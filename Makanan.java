@@ -25,5 +25,23 @@ public class Makanan extends Produk {
         System.out.println("Kedaluwarsa : " + kedaluwarsa);
         System.out.println("----------");
     }
+     public double hitungDiskon(int jumlahBeli) {
+        if (jumlahBeli >= 10) {
+            return hitungTotalHarga(jumlahBeli) * 0.05;
+        }
+        return 0;
+    }
 
+    public double hitungDiskon(int jumlahBeli, double persenDiskon) {
+        return hitungTotalHarga(jumlahBeli) * (persenDiskon / 100);
+    }
+
+    public double hitungHargaSetelahDiskon(int jumlahBeli) {
+        return hitungTotalHarga(jumlahBeli) - hitungDiskon(jumlahBeli);
+    }
+
+    @Override
+    public double hitungPajak(double harga) {
+        return harga * 0.10;
+    }
     
