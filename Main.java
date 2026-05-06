@@ -5,5 +5,11 @@ public class Main {
         Elektronik hp = new Elektronik("HP Samsung", "Samsung", 3200000, 25, 1);
         Makanan indomie = new Makanan("Indomie Goreng", 3500, 100, "2026-12-01", "Mie Instan");
         Makanan roti = new Makanan("Roti Tawar", 8000, 50, "2026-04-30", "Roti");
+
+        System.out.println("===== DAFTAR PRODUK =====");
+        laptop.tampilInfo();
+        hp.tampilInfo();
+        indomie.tampilInfo();
+        roti.tampilInfo();
     }
 }
